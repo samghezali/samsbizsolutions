@@ -30,3 +30,6 @@
   --muted: #62594f;
   --line: #e1d9cb;
 }
+
+/* Navigation principale : retrait de l’onglet Mutuelles & assurances. */
+#nav > a[href="/mutuelle-assurance-sante/"] { display: none !important; }
