@@ -39,3 +39,43 @@
 @media (min-width:1001px) and (max-width:1220px){.nav>a.nav-pme{max-width:12em;text-align:center;line-height:1.28;white-space:normal;text-wrap:balance}}
 @media (max-width:1000px){.nav.ouvert{max-height:calc(100dvh - 82px);overflow-y:auto}.nav>a.nav-pme{white-space:normal}}
 .page-pme .pme-info{margin:14px 0 0}.page-pme main .btn{text-align:center}.page-pme main .btn::after{content:none}
+
+/* Signature institutionnelle SBS commune à la navigation */
+.identite-sbs{display:flex;align-items:center;gap:14px;min-width:0;flex:none}
+.identite-sbs .marque{width:clamp(175px,15.4vw,218px)}
+.sbs-certificat{display:block;width:144px;flex:none;background:#fff}
+.sbs-certificat img{display:block;width:100%;height:auto}
+.entete .entete__ligne{height:96px;gap:16px}
+.preuve-certificat{display:block;flex:none;width:fit-content;background:white;border-radius:3px}
+.proof-item .preuve-certificat img{width:123px;max-height:none;height:auto}
+.preuve-certificat .qualiopi__logo{width:208px;max-height:none;height:auto;margin:0}
+.qualiopi .preuve-certificat{margin-bottom:20px}
+@media(min-width:1001px) and (max-width:1320px){
+  .entete .nav{gap:clamp(12px,1.2vw,16px)}
+  .entete .nav>a{font-size:.78rem}
+  .entete .nav>a.nav-pme{max-width:12em;text-align:center;line-height:1.28;white-space:normal;text-wrap:balance}
+  .entete .nav .btn{gap:8px;padding-inline:12px}
+  .identite-sbs{gap:10px}
+  .identite-sbs .marque{width:clamp(148px,15vw,195px)}
+  .sbs-certificat{width:134px}
+}
+@media(min-width:1001px) and (max-width:1100px){
+  .entete .entete__ligne{width:calc(100% - 32px);gap:10px}
+  .entete .nav{gap:11px}
+  .entete .nav .btn:after{display:none}
+}
+@media(max-width:1000px){
+  .entete .entete__ligne{height:91px}
+  .identite-sbs .marque{width:207px}
+  .entete .nav.ouvert{max-height:calc(100dvh - 100px)}
+}
+@media(max-width:540px){
+  .entete .entete__ligne{width:calc(100% - 20px);height:clamp(78px,22vw,92px);gap:6px}
+  .identite-sbs{flex:1;justify-content:space-between;gap:5px}
+  .identite-sbs .marque{width:min(41vw,191px);flex:0 1 auto;min-width:0}
+  .sbs-certificat{width:clamp(104px,33vw,140px)}
+  .entete .burger{flex:none;padding-inline:9px}
+  .entete .burger[aria-expanded=true]{padding-inline:6px}
+  .proof-item .preuve-certificat img{width:clamp(107px,31vw,126px)}
+}
+@media(max-width:355px){.entete .entete__ligne{width:calc(100% - 12px)}}
