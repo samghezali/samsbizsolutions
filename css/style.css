@@ -33,3 +33,9 @@
 
 /* Navigation principale : retrait de l’onglet Mutuelles & assurances. */
 #nav > a[href="/mutuelle-assurance-sante/"] { display: none !important; }
+
+/* Navigation des entreprises de moins de 50 salariés */
+.nav .nav-pme[aria-current="page"]{text-decoration:underline;text-underline-offset:5px}
+@media (min-width:1001px) and (max-width:1220px){.nav>a.nav-pme{max-width:12em;text-align:center;line-height:1.28;white-space:normal;text-wrap:balance}}
+@media (max-width:1000px){.nav.ouvert{max-height:calc(100dvh - 82px);overflow-y:auto}.nav>a.nav-pme{white-space:normal}}
+.page-pme .pme-info{margin:14px 0 0}.page-pme main .btn{text-align:center}.page-pme main .btn::after{content:none}
